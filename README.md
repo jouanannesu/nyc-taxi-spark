@@ -15,6 +15,7 @@ Exploring 3.6 million New York City taxi trips from September 2024 with PySpark.
 - **JFK Airport is the busiest pickup zone**, with 174,029 trips (about 5% of the total).
 - **Pickups are concentrated:** the top 10 zones account for about 37% of trips.
 - **Outside the airports, Manhattan dominates:** JFK and LaGuardia are the only top 10 zones outside Manhattan.
+- **The typical card tip is 20% of the pre-tip total, at nearly every hour.** Measured against the fare alone, tips seem to peak at 6 PM (26.8%), but that peak disappears once surcharges and fees are included.
 
 ## Data
 
