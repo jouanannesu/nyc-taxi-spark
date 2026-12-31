@@ -16,6 +16,8 @@ Exploring 3.6 million New York City taxi trips from September 2024 with PySpark.
 - **Pickups are concentrated:** the top 10 zones account for about 37% of trips.
 - **Outside the airports, Manhattan dominates:** JFK and LaGuardia are the only top 10 zones outside Manhattan.
 - **The typical card tip is 20% of the pre-tip total, at nearly every hour.** Measured against the fare alone, tips seem to peak at 6 PM (26.8%), but that peak disappears once surcharges and fees are included.
+- **Passengers are least likely to tip in the early morning.** 14.9% of card trips at 5 AM had no recorded tip, compared with 4.1% at 9 PM.
+- **About half of card trips have a tip of around 20%**, which suggests many passengers use a preset button.
 
 ## Data
 
