@@ -12,12 +12,10 @@ Exploring 3.6 million New York City taxi trips from September 2024 with PySpark.
 
 ## Key findings so far
 
-- **JFK Airport is the busiest pickup zone**, with 174,029 trips (about 5% of the total).
-- **Pickups are concentrated:** the top 10 zones account for about 37% of trips.
-- **Outside the airports, Manhattan dominates:** JFK and LaGuardia are the only top 10 zones outside Manhattan.
-- **The typical card tip is 20% of the pre-tip total, at nearly every hour.** Measured against the fare alone, tips seem to peak at 6 PM (26.8%), but that peak disappears once surcharges and fees are included.
-- **Passengers are least likely to tip in the early morning.** 14.9% of card trips at 5 AM had no recorded tip, compared with 4.1% at 9 PM.
-- **About half of card trips have a tip of around 20%**, which suggests many passengers use a preset button.
+- **Pickups are concentrated in a few places.** The top 10 of the city's taxi zones account for about 37% of trips. JFK Airport is the busiest (174,029 trips, about 5%), and eight of the other nine are in Manhattan.
+- **The busiest zone shifts through the day.** East Village leads from midnight to 4 AM, the Upper East Side from 7 AM to 3 PM, and JFK for most of the evening.
+- **The typical card tip is 20% of the pre-tip total, at nearly every hour.** Measured against the fare alone, tips seem to peak at 6 PM (26.8%), but that peak disappears once surcharges, taxes, and tolls are included. About half of card trips have a tip of around 20%, which suggests many passengers use a preset button.
+- **Early morning passengers are the least likely to tip.** 14.9% of card trips at 5 AM had no recorded tip, compared with 4.1% at 9 PM.
 
 ## Data
 
@@ -41,7 +39,7 @@ Before cleaning, 99.9% of trips were 30.75 miles or less and $152.80 or less, so
 
 ## Limitations
 
-- Cash tips aren't recorded, so tip analysis uses credit card trips only.
+- Cash tips aren't recorded, so tip analysis uses credit card trips only. Card passengers who tipped in cash appear as having no tip.
 - Some removed trips may be real trips with a distance that wasn't recorded correctly.
 - One month of data can't show seasonal patterns.
 
